@@ -1,0 +1,4 @@
+C:\Users\Aluno.FATECITU\Documents\Atividade DS 02 04\SistemaFilmes\SistemaFilmes\obj\Debug\net10.0\SistemaFilmes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno.FATECITU\Documents\Atividade DS 02 04\SistemaFilmes\SistemaFilmes\obj\Debug\net10.0\SistemaFilmes.AssemblyInfoInputs.cache
+C:\Users\Aluno.FATECITU\Documents\Atividade DS 02 04\SistemaFilmes\SistemaFilmes\obj\Debug\net10.0\SistemaFilmes.AssemblyInfo.cs
+C:\Users\Aluno.FATECITU\Documents\Atividade DS 02 04\SistemaFilmes\SistemaFilmes\obj\Debug\net10.0\SistemaFilmes.csproj.CoreCompileInputs.cache
